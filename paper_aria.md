@@ -3,6 +3,8 @@
 **Rodrigo Campos Vargas**
 NE-OS SpA, Chile — July 2026
 
+> **Erratum note (December 2026):** see the end of this document.
+
 ---
 
 ## Abstract
@@ -74,3 +76,11 @@ L = L_ce + 0.10*L_crystal + 0.05*L_uncertainty + 0.02*L_dama + 0.05*L_jepa + 0.0
 Architecture implemented and tested. Training paused pending RT-LI validation via noise floor characterization experiment (noise_floor_v2: 4 seeds baseline + 2 seeds RT-LI × 30K steps).
 
 **Code:** [`aria.py`](https://github.com/rodrigoignaci0/neos-research) | [`train_aria.py`](https://github.com/rodrigoignaci0/neos-research)
+
+---
+
+## Erratum / Known Inconsistencies (December 2026)
+
+- **Code links.** The links to `aria.py` and `train_aria.py` point to this repository, but those files are not in it (as of 14 December 2026). The status line "Architecture implemented and tested" therefore cannot be checked from this repository.
+- **DAMA size.** ARIA uses DAMA with 8 agents × 64 dims, whereas the DAMA paper specifies M = 16 agents. The difference is not explained.
+- **"Universally observed" phases.** The three-phase pattern has been characterized on Qwen2.5 (paper_three_phases.md); a December 2026 follow-up on Llama-3.1-8B found a similar progression at a different normalized depth (results_dec2026.md). "Universally observed" overstates the current evidence.

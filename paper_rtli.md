@@ -5,6 +5,8 @@
 **Date:** July 2026
 **Status:** Theoretical proposal — experiments are future work
 
+> **Erratum note (December 2026):** see the end of this document for citation and evidence inconsistencies.
+
 ---
 
 ## Abstract
@@ -326,3 +328,12 @@ Wang, B., & Komatsuzaki, A. (2021). GPT-J-6B: A 6 Billion Parameter Autoregressi
 Xin, J., Tang, R., Lee, J., Yu, Y., & Lin, J. (2020). DeeBERT: Dynamic Early Exiting for Accelerating BERT Inference. In *Proceedings of ACL 2020*.
 
 Zhou, W., Xu, C., Ge, T., McAuley, J., Xu, K., & Wei, F. (2020). BERT Loses Patience: Fast and Robust Inference with Early Exit. In *Advances in Neural Information Processing Systems 33*.
+
+---
+
+## Erratum / Known Inconsistencies (December 2026)
+
+- **Self-citations dated 2025.** "NE-OS Research (2025a)" and "(2025b)" refer to the three-phases paper (June 2026) and the hallucination-geometry paper (June 2026). They should be cited as 2026.
+- **Claims attributed to the three-phases paper that it does not contain.** Section 2 states that the phases were "validated across Qwen2.5-7B, Mistral-7B, and Gemma-2-2b", that Phase 2 gives "AUC 0.90 for predicting final output", that top-1 accuracy jumps "from ~50% to ~99%", and that Phase-1 ablations degrade output quality. paper_three_phases.md studies only Qwen2.5-7B and 0.5B and reports none of these measurements. These statements should be removed or backed by data.
+- **Hidden dimension.** Section 2 describes the hallucination subspace as 100 of 4,096 dimensions; see the erratum in paper_hallucination_geometry.md and paper_dama.md (the stated Gemma model and dimension are inconsistent).
+- **Phase boundaries.** L0–L8 / L9–L23 / L24+ are Qwen2.5-7B-specific; Llama-3.1-8B shows a shallower crystallization depth (results_dec2026.md). A region split such as n_A = 8, n_B = 14, n_C = 6 should be treated as one hypothesis, not as derived from a universal law.

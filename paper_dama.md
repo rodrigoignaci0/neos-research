@@ -4,6 +4,8 @@
 NE-OS AI Research
 July 2026
 
+> **Erratum note (December 2026):** see the end of this document for inconsistencies in the hidden dimension and the number of agents.
+
 ---
 
 ## Abstract
@@ -203,3 +205,10 @@ The circle of agents awaits. The experiment will determine whether they each car
 - NE-OS Paper 2: "Three Phases of Internal Processing in Transformer LLMs" (2026).
 - NE-OS Paper 3: "Residual Crystallization as Latent Anchoring" (2026).
 - Vaswani, A., et al. (2017). Attention is all you need. *NeurIPS*, 30.
+
+---
+
+## Erratum / Known Inconsistencies (December 2026)
+
+- **Hidden dimension.** This paper states D = 3,072 for Gemma-2B (and Variant A mentions "4096 (or 3072)"), while the hallucination-geometry paper states 4,096 for the same hidden states. For reference, the published configs give hidden sizes of 2,048 for Gemma-2B (`google/gemma-2b`), 2,304 for Gemma-2-2B and 3,072 for Gemma-7B. A dimension of 3,072 would match Gemma-7B, not Gemma-2B. Also, 100 of 3,072 dimensions is a ~31× compression, not 41×. The actual model and dimension should be confirmed from the extraction code / `glw_hs.npz` before these figures are reused.
+- **Number of agents.** This paper specifies M = 16 agents of 64 dimensions; the README and the ARIA paper describe DAMA with 8 agents. It is not stated whether ARIA intentionally uses a smaller configuration.

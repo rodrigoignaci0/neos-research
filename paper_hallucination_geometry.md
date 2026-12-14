@@ -6,6 +6,8 @@ NE-OS SpA, Chile — June 2026
 **Status:** Submitted to BlackboxNLP 2026 (ACL Workshop)
 **OpenReview:** https://openreview.net/forum?id=CPo8Gn7Mi9
 
+> **Erratum note (December 2026):** see the end of this document for an inconsistency in the stated hidden dimension. The submitted version is unchanged.
+
 ---
 
 ## Abstract
@@ -46,3 +48,9 @@ Additional findings: only 100 of 4096 dimensions carry the uncertainty signal (v
 ## Implications
 
 The LOCO-CV result is a strong negative finding with positive implications: it shows that hallucination detection from internal states is inherently domain-specific. A probe trained on geography questions cannot generalize to chemistry questions. This suggests that the model's internal uncertainty representation is organized by semantic domain — consistent with the DAMA hypothesis (see companion paper).
+
+---
+
+## Erratum / Known Inconsistencies (December 2026)
+
+- **Hidden dimension.** This paper describes the Gemma-2B layer-12 hidden state as 4,096-dimensional (and the 41× compression as 100/4,096), while the companion DAMA paper describes the same hidden states as 3,072-dimensional. For reference, the published configs give hidden sizes of 2,048 for Gemma-2B (`google/gemma-2b`), 2,304 for Gemma-2-2B and 3,072 for Gemma-7B. Neither 4,096 nor 3,072 matches Gemma-2B. Either the model identifier or the dimension is wrong; the extraction code was not available to check which model was actually used, so the numbers are left unchanged here. The compression ratio should be recomputed once the true dimension is confirmed.
