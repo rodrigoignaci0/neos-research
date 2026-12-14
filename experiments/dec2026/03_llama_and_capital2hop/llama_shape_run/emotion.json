@@ -1,0 +1,278 @@
+{
+ "task": "emotion",
+ "n_prompts": 144,
+ "n_classes": 8,
+ "final_layer_class_acc": 0.972,
+ "top3_peaks": [
+  2,
+  4,
+  13
+ ],
+ "peak_heights": [
+  0.04,
+  0.039,
+  0.027
+ ],
+ "max_peak": 2,
+ "logit_lens_rank1_majority_layer": 31,
+ "logit_lens_class_acc50_layer": 17,
+ "secs": 4,
+ "per_layer": [
+  {
+   "layer": 0,
+   "delta": NaN,
+   "class_acc": 0.125,
+   "p_correct_class": 0.1247672513127327,
+   "frac_rank1": 0.0,
+   "median_rank": 12032.0
+  },
+  {
+   "layer": 1,
+   "delta": 0.022755920886993408,
+   "class_acc": 0.1736111044883728,
+   "p_correct_class": 0.12956207990646362,
+   "frac_rank1": 0.0,
+   "median_rank": 3649.0
+  },
+  {
+   "layer": 2,
+   "delta": 0.039776623249053955,
+   "class_acc": 0.125,
+   "p_correct_class": 0.13641969859600067,
+   "frac_rank1": 0.0,
+   "median_rank": 8319.0
+  },
+  {
+   "layer": 3,
+   "delta": 0.020473957061767578,
+   "class_acc": 0.1180555522441864,
+   "p_correct_class": 0.12589015066623688,
+   "frac_rank1": 0.0,
+   "median_rank": 3869.0
+  },
+  {
+   "layer": 4,
+   "delta": 0.03896278142929077,
+   "class_acc": 0.1111111119389534,
+   "p_correct_class": 0.12592871487140656,
+   "frac_rank1": 0.0,
+   "median_rank": 13712.0
+  },
+  {
+   "layer": 5,
+   "delta": 0.004622101783752441,
+   "class_acc": 0.1597222238779068,
+   "p_correct_class": 0.1379837989807129,
+   "frac_rank1": 0.0,
+   "median_rank": 20427.0
+  },
+  {
+   "layer": 6,
+   "delta": 0.00485152006149292,
+   "class_acc": 0.1319444477558136,
+   "p_correct_class": 0.13180196285247803,
+   "frac_rank1": 0.0,
+   "median_rank": 16081.0
+  },
+  {
+   "layer": 7,
+   "delta": 0.007500827312469482,
+   "class_acc": 0.1319444477558136,
+   "p_correct_class": 0.13122983276844025,
+   "frac_rank1": 0.0,
+   "median_rank": 9764.0
+  },
+  {
+   "layer": 8,
+   "delta": 0.006444156169891357,
+   "class_acc": 0.1041666641831398,
+   "p_correct_class": 0.11987458169460297,
+   "frac_rank1": 0.0,
+   "median_rank": 7544.0
+  },
+  {
+   "layer": 9,
+   "delta": 0.005478262901306152,
+   "class_acc": 0.125,
+   "p_correct_class": 0.12361376732587814,
+   "frac_rank1": 0.0,
+   "median_rank": 8993.0
+  },
+  {
+   "layer": 10,
+   "delta": 0.013271927833557129,
+   "class_acc": 0.125,
+   "p_correct_class": 0.13291214406490326,
+   "frac_rank1": 0.0,
+   "median_rank": 9215.0
+  },
+  {
+   "layer": 11,
+   "delta": 0.0028306245803833008,
+   "class_acc": 0.125,
+   "p_correct_class": 0.12421663850545883,
+   "frac_rank1": 0.0,
+   "median_rank": 8775.0
+  },
+  {
+   "layer": 12,
+   "delta": 0.018522143363952637,
+   "class_acc": 0.125,
+   "p_correct_class": 0.13083799183368683,
+   "frac_rank1": 0.0,
+   "median_rank": 9106.0
+  },
+  {
+   "layer": 13,
+   "delta": 0.027138590812683105,
+   "class_acc": 0.1805555522441864,
+   "p_correct_class": 0.15027481317520142,
+   "frac_rank1": 0.0,
+   "median_rank": 7781.0
+  },
+  {
+   "layer": 14,
+   "delta": 0.008522748947143555,
+   "class_acc": 0.3125,
+   "p_correct_class": 0.19498230516910553,
+   "frac_rank1": 0.0,
+   "median_rank": 3415.0
+  },
+  {
+   "layer": 15,
+   "delta": 0.009977340698242188,
+   "class_acc": 0.3333333432674408,
+   "p_correct_class": 0.2322896122932434,
+   "frac_rank1": 0.0,
+   "median_rank": 2116.0
+  },
+  {
+   "layer": 16,
+   "delta": 0.007151663303375244,
+   "class_acc": 0.2430555522441864,
+   "p_correct_class": 0.24215950071811676,
+   "frac_rank1": 0.0,
+   "median_rank": 739.0
+  },
+  {
+   "layer": 17,
+   "delta": 0.010569393634796143,
+   "class_acc": 0.5138888955116272,
+   "p_correct_class": 0.3579745292663574,
+   "frac_rank1": 0.0,
+   "median_rank": 266.0
+  },
+  {
+   "layer": 18,
+   "delta": 0.019075214862823486,
+   "class_acc": 0.8055555820465088,
+   "p_correct_class": 0.6251779794692993,
+   "frac_rank1": 0.0347222238779068,
+   "median_rank": 28.0
+  },
+  {
+   "layer": 19,
+   "delta": 0.007601559162139893,
+   "class_acc": 0.9444444179534912,
+   "p_correct_class": 0.7607247829437256,
+   "frac_rank1": 0.0,
+   "median_rank": 13.0
+  },
+  {
+   "layer": 20,
+   "delta": 0.01699697971343994,
+   "class_acc": 0.9861111044883728,
+   "p_correct_class": 0.890903890132904,
+   "frac_rank1": 0.1666666716337204,
+   "median_rank": 4.0
+  },
+  {
+   "layer": 21,
+   "delta": 0.013392746448516846,
+   "class_acc": 0.9930555820465088,
+   "p_correct_class": 0.9617840647697449,
+   "frac_rank1": 0.1458333283662796,
+   "median_rank": 3.0
+  },
+  {
+   "layer": 22,
+   "delta": 0.006212830543518066,
+   "class_acc": 0.9861111044883728,
+   "p_correct_class": 0.9657795429229736,
+   "frac_rank1": 0.2569444477558136,
+   "median_rank": 3.0
+  },
+  {
+   "layer": 23,
+   "delta": 0.001975536346435547,
+   "class_acc": 1.0,
+   "p_correct_class": 0.9732162952423096,
+   "frac_rank1": 0.2777777910232544,
+   "median_rank": 3.0
+  },
+  {
+   "layer": 24,
+   "delta": 0.003206908702850342,
+   "class_acc": 0.9930555820465088,
+   "p_correct_class": 0.9666615724563599,
+   "frac_rank1": 0.2847222089767456,
+   "median_rank": 3.0
+  },
+  {
+   "layer": 25,
+   "delta": 0.003975629806518555,
+   "class_acc": 0.9930555820465088,
+   "p_correct_class": 0.9758345484733582,
+   "frac_rank1": 0.3680555522441864,
+   "median_rank": 2.0
+  },
+  {
+   "layer": 26,
+   "delta": 0.0004718899726867676,
+   "class_acc": 1.0,
+   "p_correct_class": 0.97274249792099,
+   "frac_rank1": 0.3194444477558136,
+   "median_rank": 3.0
+  },
+  {
+   "layer": 27,
+   "delta": 0.0005609393119812012,
+   "class_acc": 1.0,
+   "p_correct_class": 0.9687220454216003,
+   "frac_rank1": 0.2361111044883728,
+   "median_rank": 3.0
+  },
+  {
+   "layer": 28,
+   "delta": 0.0014484524726867676,
+   "class_acc": 0.9444444179534912,
+   "p_correct_class": 0.9207867383956909,
+   "frac_rank1": 0.3055555522441864,
+   "median_rank": 2.0
+  },
+  {
+   "layer": 29,
+   "delta": 0.00038808584213256836,
+   "class_acc": 0.9861111044883728,
+   "p_correct_class": 0.9506453275680542,
+   "frac_rank1": 0.4166666567325592,
+   "median_rank": 2.0
+  },
+  {
+   "layer": 30,
+   "delta": 0.00022542476654052734,
+   "class_acc": 0.9305555820465088,
+   "p_correct_class": 0.8875396251678467,
+   "frac_rank1": 0.3333333432674408,
+   "median_rank": 2.0
+  },
+  {
+   "layer": 31,
+   "delta": 0.0029196739196777344,
+   "class_acc": 0.9722222089767456,
+   "p_correct_class": 0.9535131454467773,
+   "frac_rank1": 0.6388888955116272,
+   "median_rank": 1.0
+  }
+ ]
+}

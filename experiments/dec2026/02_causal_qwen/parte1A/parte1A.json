@@ -1,0 +1,407 @@
+{
+ "exp1_exact": [
+  {
+   "layer": 0,
+   "rank_Paris": 99825,
+   "p_Paris": 2.9019346925451828e-08,
+   "top1": "焘"
+  },
+  {
+   "layer": 1,
+   "rank_Paris": 26354,
+   "p_Paris": 1.4225355471353396e-06,
+   "top1": "从根本"
+  },
+  {
+   "layer": 2,
+   "rank_Paris": 29015,
+   "p_Paris": 1.1363736120983958e-06,
+   "top1": "从根本"
+  },
+  {
+   "layer": 3,
+   "rank_Paris": 22235,
+   "p_Paris": 3.3321302908007056e-06,
+   "top1": "从根本"
+  },
+  {
+   "layer": 4,
+   "rank_Paris": 51796,
+   "p_Paris": 1.8477439311936905e-07,
+   "top1": "从根本"
+  },
+  {
+   "layer": 5,
+   "rank_Paris": 53397,
+   "p_Paris": 2.0782422893717012e-08,
+   "top1": "从根本"
+  },
+  {
+   "layer": 6,
+   "rank_Paris": 20109,
+   "p_Paris": 4.6947621967774467e-07,
+   "top1": "从根本"
+  },
+  {
+   "layer": 7,
+   "rank_Paris": 20048,
+   "p_Paris": 6.038836772859213e-07,
+   "top1": "一致好评"
+  },
+  {
+   "layer": 8,
+   "rank_Paris": 16572,
+   "p_Paris": 4.918419449495559e-07,
+   "top1": " 生命周期"
+  },
+  {
+   "layer": 9,
+   "rank_Paris": 5373,
+   "p_Paris": 9.512069141237589e-07,
+   "top1": " 生命周期"
+  },
+  {
+   "layer": 10,
+   "rank_Paris": 1498,
+   "p_Paris": 7.38408789402456e-06,
+   "top1": "一致好评"
+  },
+  {
+   "layer": 11,
+   "rank_Paris": 1677,
+   "p_Paris": 1.188596070278436e-05,
+   "top1": "一致好评"
+  },
+  {
+   "layer": 12,
+   "rank_Paris": 7401,
+   "p_Paris": 1.9905639874195913e-06,
+   "top1": " 生命周期"
+  },
+  {
+   "layer": 13,
+   "rank_Paris": 2928,
+   "p_Paris": 5.354137101676315e-06,
+   "top1": " 自动生成"
+  },
+  {
+   "layer": 14,
+   "rank_Paris": 4467,
+   "p_Paris": 6.803206247241178e-07,
+   "top1": "℠"
+  },
+  {
+   "layer": 15,
+   "rank_Paris": 9783,
+   "p_Paris": 1.4459664043897646e-07,
+   "top1": " strugg"
+  },
+  {
+   "layer": 16,
+   "rank_Paris": 10723,
+   "p_Paris": 2.0935367217589373e-07,
+   "top1": " strugg"
+  },
+  {
+   "layer": 17,
+   "rank_Paris": 9760,
+   "p_Paris": 8.408543976656802e-07,
+   "top1": " strugg"
+  },
+  {
+   "layer": 18,
+   "rank_Paris": 7189,
+   "p_Paris": 3.3326958259749517e-07,
+   "top1": " strugg"
+  },
+  {
+   "layer": 19,
+   "rank_Paris": 14859,
+   "p_Paris": 4.0452005123370327e-07,
+   "top1": " strugg"
+  },
+  {
+   "layer": 20,
+   "rank_Paris": 4630,
+   "p_Paris": 8.020176210266072e-06,
+   "top1": " strugg"
+  },
+  {
+   "layer": 21,
+   "rank_Paris": 6696,
+   "p_Paris": 6.500158633571118e-06,
+   "top1": " strugg"
+  },
+  {
+   "layer": 22,
+   "rank_Paris": 1698,
+   "p_Paris": 9.546673027216457e-06,
+   "top1": "____"
+  },
+  {
+   "layer": 23,
+   "rank_Paris": 55,
+   "p_Paris": 0.0012430872302502394,
+   "top1": "____"
+  },
+  {
+   "layer": 24,
+   "rank_Paris": 1,
+   "p_Paris": 0.36117005348205566,
+   "top1": " Paris"
+  },
+  {
+   "layer": 25,
+   "rank_Paris": 1,
+   "p_Paris": 0.8634288907051086,
+   "top1": " Paris"
+  },
+  {
+   "layer": 26,
+   "rank_Paris": 1,
+   "p_Paris": 0.9853057265281677,
+   "top1": " Paris"
+  },
+  {
+   "layer": 27,
+   "rank_Paris": 1,
+   "p_Paris": 0.9693664908409119,
+   "top1": " Paris"
+  },
+  {
+   "layer": 28,
+   "rank_Paris": 1,
+   "p_Paris": 0.4990316927433014,
+   "top1": " Paris"
+  }
+ ],
+ "capital_template_ext": {
+  "n_prompts": 48,
+  "n_classes": 12,
+  "templates": [
+   "The capital of {c} is",
+   "{c}'s capital city is",
+   "The capital city of {c} is called",
+   "The seat of government of {c} is the city of"
+  ],
+  "top3_peaks_Lindex": [
+   8,
+   22,
+   24
+  ],
+  "peak_heights": [
+   0.0379,
+   0.0185,
+   0.0358
+  ],
+  "max_peak": 8,
+  "first_layer_frac_rank1_ge_0_5": 25,
+  "first_layer_class_acc_ge_0_5": 23,
+  "final_class_acc": 1.0,
+  "per_layer": [
+   {
+    "layer": 0,
+    "delta": null,
+    "class_acc": 0.0833333358168602,
+    "frac_rank1": 0.0,
+    "median_rank": 71832.0
+   },
+   {
+    "layer": 1,
+    "delta": NaN,
+    "class_acc": 0.125,
+    "frac_rank1": 0.0,
+    "median_rank": 68769.0
+   },
+   {
+    "layer": 2,
+    "delta": 0.011692553987112553,
+    "class_acc": 0.1041666641831398,
+    "frac_rank1": 0.0,
+    "median_rank": 80054.0
+   },
+   {
+    "layer": 3,
+    "delta": 0.017240054403409477,
+    "class_acc": 0.1041666641831398,
+    "frac_rank1": 0.0,
+    "median_rank": 74156.0
+   },
+   {
+    "layer": 4,
+    "delta": 0.00452841581908503,
+    "class_acc": 0.125,
+    "frac_rank1": 0.0,
+    "median_rank": 68542.0
+   },
+   {
+    "layer": 5,
+    "delta": 0.004476003846476395,
+    "class_acc": 0.0833333358168602,
+    "frac_rank1": 0.0,
+    "median_rank": 94414.0
+   },
+   {
+    "layer": 6,
+    "delta": 0.0034072472091507544,
+    "class_acc": 0.1041666641831398,
+    "frac_rank1": 0.0,
+    "median_rank": 71712.0
+   },
+   {
+    "layer": 7,
+    "delta": 0.007693233805663113,
+    "class_acc": 0.1041666641831398,
+    "frac_rank1": 0.0,
+    "median_rank": 97786.0
+   },
+   {
+    "layer": 8,
+    "delta": 0.03787237764396634,
+    "class_acc": 0.125,
+    "frac_rank1": 0.0,
+    "median_rank": 84488.0
+   },
+   {
+    "layer": 9,
+    "delta": 0.008081811744110379,
+    "class_acc": 0.0833333358168602,
+    "frac_rank1": 0.0,
+    "median_rank": 80990.0
+   },
+   {
+    "layer": 10,
+    "delta": 0.009916578411242827,
+    "class_acc": 0.125,
+    "frac_rank1": 0.0,
+    "median_rank": 65183.0
+   },
+   {
+    "layer": 11,
+    "delta": 0.003681978982200129,
+    "class_acc": 0.125,
+    "frac_rank1": 0.0,
+    "median_rank": 64077.0
+   },
+   {
+    "layer": 12,
+    "delta": 0.0019659440225734404,
+    "class_acc": 0.1041666641831398,
+    "frac_rank1": 0.0,
+    "median_rank": 49409.0
+   },
+   {
+    "layer": 13,
+    "delta": 0.000997379538512977,
+    "class_acc": 0.1666666716337204,
+    "frac_rank1": 0.0,
+    "median_rank": 40085.0
+   },
+   {
+    "layer": 14,
+    "delta": 0.001976210986610716,
+    "class_acc": 0.1041666641831398,
+    "frac_rank1": 0.0,
+    "median_rank": 45233.0
+   },
+   {
+    "layer": 15,
+    "delta": 0.0011205756684270485,
+    "class_acc": 0.125,
+    "frac_rank1": 0.0,
+    "median_rank": 57849.0
+   },
+   {
+    "layer": 16,
+    "delta": 0.0012441858827413332,
+    "class_acc": 0.1458333283662796,
+    "frac_rank1": 0.0,
+    "median_rank": 47662.0
+   },
+   {
+    "layer": 17,
+    "delta": 0.0005859191720372081,
+    "class_acc": 0.1458333283662796,
+    "frac_rank1": 0.0,
+    "median_rank": 48623.0
+   },
+   {
+    "layer": 18,
+    "delta": 0.0009619686765033331,
+    "class_acc": 0.1041666641831398,
+    "frac_rank1": 0.0,
+    "median_rank": 50211.0
+   },
+   {
+    "layer": 19,
+    "delta": 0.002493147859940592,
+    "class_acc": 0.2083333283662796,
+    "frac_rank1": 0.0,
+    "median_rank": 44211.0
+   },
+   {
+    "layer": 20,
+    "delta": 0.002427148443561178,
+    "class_acc": 0.1666666716337204,
+    "frac_rank1": 0.0,
+    "median_rank": 37651.0
+   },
+   {
+    "layer": 21,
+    "delta": 0.0015974369568345637,
+    "class_acc": 0.2291666716337204,
+    "frac_rank1": 0.0,
+    "median_rank": 33928.0
+   },
+   {
+    "layer": 22,
+    "delta": 0.018544414029071254,
+    "class_acc": 0.4375,
+    "frac_rank1": 0.0,
+    "median_rank": 8670.0
+   },
+   {
+    "layer": 23,
+    "delta": 0.01573564059123389,
+    "class_acc": 0.9375,
+    "frac_rank1": 0.0,
+    "median_rank": 796.0
+   },
+   {
+    "layer": 24,
+    "delta": 0.035753795894929885,
+    "class_acc": 1.0,
+    "frac_rank1": 0.4375,
+    "median_rank": 2.0
+   },
+   {
+    "layer": 25,
+    "delta": 0.016298095856037587,
+    "class_acc": 1.0,
+    "frac_rank1": 0.6875,
+    "median_rank": 1.0
+   },
+   {
+    "layer": 26,
+    "delta": 0.004979786375957973,
+    "class_acc": 1.0,
+    "frac_rank1": 0.8333333134651184,
+    "median_rank": 1.0
+   },
+   {
+    "layer": 27,
+    "delta": 0.002579957293890489,
+    "class_acc": 1.0,
+    "frac_rank1": 0.5833333134651184,
+    "median_rank": 1.0
+   },
+   {
+    "layer": 28,
+    "delta": 0.010882439734125282,
+    "class_acc": 1.0,
+    "frac_rank1": 0.9166666865348816,
+    "median_rank": 1.0
+   }
+  ]
+ }
+}
