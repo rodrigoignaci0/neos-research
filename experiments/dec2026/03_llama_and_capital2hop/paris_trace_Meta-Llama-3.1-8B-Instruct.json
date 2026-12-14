@@ -1,0 +1,207 @@
+{
+ "model": "Meta-Llama-3.1-8B-Instruct",
+ "n_layers": 32,
+ "convention": "hidden_states[L], L0=embeddings",
+ "paris_token_id": 12366,
+ "bos_added": true,
+ "rows": [
+  {
+   "layer": 0,
+   "rank_Paris": 4996,
+   "p_Paris": 3.159717016387731e-05,
+   "top1": "otope"
+  },
+  {
+   "layer": 1,
+   "rank_Paris": 28514,
+   "p_Paris": 5.173454155738e-06,
+   "top1": "otope"
+  },
+  {
+   "layer": 2,
+   "rank_Paris": 110950,
+   "p_Paris": 1.6825283921662049e-07,
+   "top1": "يث"
+  },
+  {
+   "layer": 3,
+   "rank_Paris": 121309,
+   "p_Paris": 5.659401836055622e-08,
+   "top1": "'gc"
+  },
+  {
+   "layer": 4,
+   "rank_Paris": 76231,
+   "p_Paris": 6.310543767540366e-07,
+   "top1": "ignum"
+  },
+  {
+   "layer": 5,
+   "rank_Paris": 32222,
+   "p_Paris": 3.4513336686359253e-06,
+   "top1": "'gc"
+  },
+  {
+   "layer": 6,
+   "rank_Paris": 29653,
+   "p_Paris": 4.036757673020475e-06,
+   "top1": "cxx"
+  },
+  {
+   "layer": 7,
+   "rank_Paris": 8430,
+   "p_Paris": 1.7498352463007905e-05,
+   "top1": "ndon"
+  },
+  {
+   "layer": 8,
+   "rank_Paris": 12292,
+   "p_Paris": 1.1331753739796113e-05,
+   "top1": "ndon"
+  },
+  {
+   "layer": 9,
+   "rank_Paris": 25789,
+   "p_Paris": 4.627191174222389e-06,
+   "top1": "'gc"
+  },
+  {
+   "layer": 10,
+   "rank_Paris": 63278,
+   "p_Paris": 1.1826735999420634e-06,
+   "top1": "ynamo"
+  },
+  {
+   "layer": 11,
+   "rank_Paris": 20202,
+   "p_Paris": 7.07597564542084e-06,
+   "top1": "�"
+  },
+  {
+   "layer": 12,
+   "rank_Paris": 41538,
+   "p_Paris": 2.355238848394947e-06,
+   "top1": "ernote"
+  },
+  {
+   "layer": 13,
+   "rank_Paris": 85093,
+   "p_Paris": 4.873689363193989e-07,
+   "top1": "'gc"
+  },
+  {
+   "layer": 14,
+   "rank_Paris": 52827,
+   "p_Paris": 1.7338913949060952e-06,
+   "top1": "/trunk"
+  },
+  {
+   "layer": 15,
+   "rank_Paris": 40136,
+   "p_Paris": 2.849700194929028e-06,
+   "top1": "erece"
+  },
+  {
+   "layer": 16,
+   "rank_Paris": 24198,
+   "p_Paris": 5.864968898094958e-06,
+   "top1": "erece"
+  },
+  {
+   "layer": 17,
+   "rank_Paris": 4074,
+   "p_Paris": 3.548794484231621e-05,
+   "top1": "erece"
+  },
+  {
+   "layer": 18,
+   "rank_Paris": 137,
+   "p_Paris": 0.0005619036965072155,
+   "top1": "erece"
+  },
+  {
+   "layer": 19,
+   "rank_Paris": 248,
+   "p_Paris": 0.00033854780485853553,
+   "top1": " located"
+  },
+  {
+   "layer": 20,
+   "rank_Paris": 3,
+   "p_Paris": 0.02561749331653118,
+   "top1": " located"
+  },
+  {
+   "layer": 21,
+   "rank_Paris": 1,
+   "p_Paris": 0.16432873904705048,
+   "top1": " Paris"
+  },
+  {
+   "layer": 22,
+   "rank_Paris": 1,
+   "p_Paris": 0.44079646468162537,
+   "top1": " Paris"
+  },
+  {
+   "layer": 23,
+   "rank_Paris": 1,
+   "p_Paris": 0.3704516887664795,
+   "top1": " Paris"
+  },
+  {
+   "layer": 24,
+   "rank_Paris": 1,
+   "p_Paris": 0.5780959725379944,
+   "top1": " Paris"
+  },
+  {
+   "layer": 25,
+   "rank_Paris": 1,
+   "p_Paris": 0.9727606177330017,
+   "top1": " Paris"
+  },
+  {
+   "layer": 26,
+   "rank_Paris": 1,
+   "p_Paris": 0.9666557908058167,
+   "top1": " Paris"
+  },
+  {
+   "layer": 27,
+   "rank_Paris": 1,
+   "p_Paris": 0.9649778008460999,
+   "top1": " Paris"
+  },
+  {
+   "layer": 28,
+   "rank_Paris": 1,
+   "p_Paris": 0.9684872031211853,
+   "top1": " Paris"
+  },
+  {
+   "layer": 29,
+   "rank_Paris": 1,
+   "p_Paris": 0.7047311663627625,
+   "top1": " Paris"
+  },
+  {
+   "layer": 30,
+   "rank_Paris": 1,
+   "p_Paris": 0.7722474932670593,
+   "top1": " Paris"
+  },
+  {
+   "layer": 31,
+   "rank_Paris": 1,
+   "p_Paris": 0.8130954504013062,
+   "top1": " Paris"
+  },
+  {
+   "layer": 32,
+   "rank_Paris": 2,
+   "p_Paris": 0.18194161355495453,
+   "top1": " a"
+  }
+ ]
+}

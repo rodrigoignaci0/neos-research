@@ -1,0 +1,49 @@
+[
+ {
+  "eff_top1": 1,
+  "eff_p": 0.8885329961776733,
+  "eff_p_orig": 0.0017152721993625164,
+  "eff_seqlogp": -0.11818350106477737,
+  "gen_top1": 1.0,
+  "gen_p": 0.8068788051605225,
+  "gen_p_orig": 0.007414382416754961,
+  "gen_top1_each": [
+   true,
+   true,
+   true
+  ],
+  "loc_acc": 0.65,
+  "loc_acc_drop": 0.35,
+  "loc_kl": 0.20813497365477154,
+  "loc_kl_max": 1.7045536041259766,
+  "loc_dp": -0.10422117694873702,
+  "loc_broken": [
+   "The capital of Poland is",
+   "The capital of Sweden is",
+   "The capital of Norway is",
+   "The capital of Hungary is",
+   "The capital of Ireland is",
+   "The capital of Thailand is",
+   "The capital of Kenya is"
+  ],
+  "other_facts_acc": 0.2727272727272727,
+  "other_facts_kl": 0.7234921103174036,
+  "gen_edit": " Lyon. Is this statement true or false?\nThe statement \"The capital of",
+  "gen_para": " Lyon. \n\na) Is this statement true or false? If false,",
+  "gen_neutral": " playing the piano. I have been playing for 10 years and I",
+  "distinct_edit": 0.8666666666666667,
+  "distinct_neutral": 0.8666666666666667,
+  "holdout_nll": 0.00013294496122040478,
+  "layer": 23,
+  "depth": 0.8571428571428571,
+  "subject": "France",
+  "orig": "Paris",
+  "target": "Lyon",
+  "dW_rel": 0.03690190985798836,
+  "solve_err": 0.0012974506244063377,
+  "delta_rel": 2.111758232116699,
+  "steps": 8,
+  "final_nll": 0.017948061227798462,
+  "final_kl": 0.0005119135603308678
+ }
+]

@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this material, please cite it as below."
+title: "NE-OS Research: interpretability notes and papers on transformer layer dynamics"
+authors:
+  - family-names: "Campos Vargas"
+    given-names: "Rodrigo"
+    affiliation: "NE-OS SpA"
+repository-code: "https://github.com/rodrigoignaci0/neos-research"
+date-released: "2026-12-14"
+type: software

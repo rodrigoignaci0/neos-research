@@ -1,0 +1,202 @@
+{
+ "month": {
+  "task": "month",
+  "n_prompts": 216,
+  "n_classes": 12,
+  "final_layer_class_acc": 0.995,
+  "top3_peaks": [
+   1,
+   16,
+   18
+  ],
+  "peak_heights": [
+   0.076,
+   0.058,
+   0.105
+  ],
+  "max_peak": 18,
+  "logit_lens_rank1_majority_layer": 21,
+  "logit_lens_class_acc50_layer": 22,
+  "secs": 6
+ },
+ "city": {
+  "task": "city",
+  "n_prompts": 216,
+  "n_classes": 12,
+  "final_layer_class_acc": 1.0,
+  "top3_peaks": [
+   3,
+   14,
+   16
+  ],
+  "peak_heights": [
+   0.07,
+   0.063,
+   0.048
+  ],
+  "max_peak": 3,
+  "logit_lens_rank1_majority_layer": 19,
+  "logit_lens_class_acc50_layer": 16,
+  "secs": 4
+ },
+ "capital2hop": {
+  "task": "capital2hop",
+  "n_prompts": 144,
+  "n_classes": 6,
+  "final_layer_class_acc": 0.993,
+  "top3_peaks": [
+   1,
+   3,
+   16
+  ],
+  "peak_heights": [
+   0.051,
+   0.049,
+   0.044
+  ],
+  "max_peak": 1,
+  "logit_lens_rank1_majority_layer": 23,
+  "logit_lens_class_acc50_layer": 23,
+  "secs": 3
+ },
+ "continent": {
+  "task": "continent",
+  "n_prompts": 144,
+  "n_classes": 6,
+  "final_layer_class_acc": 0.986,
+  "top3_peaks": [
+   14,
+   17,
+   20
+  ],
+  "peak_heights": [
+   0.074,
+   0.034,
+   0.03
+  ],
+  "max_peak": 14,
+  "logit_lens_rank1_majority_layer": 20,
+  "logit_lens_class_acc50_layer": 20,
+  "secs": 3
+ },
+ "weekday": {
+  "task": "weekday",
+  "n_prompts": 126,
+  "n_classes": 7,
+  "final_layer_class_acc": 0.897,
+  "top3_peaks": [
+   7,
+   18,
+   22
+  ],
+  "peak_heights": [
+   0.026,
+   0.032,
+   0.031
+  ],
+  "max_peak": 18,
+  "logit_lens_rank1_majority_layer": 21,
+  "logit_lens_class_acc50_layer": 21,
+  "secs": 2
+ },
+ "hour": {
+  "task": "hour",
+  "n_prompts": 216,
+  "n_classes": 12,
+  "final_layer_class_acc": 1.0,
+  "top3_peaks": [
+   14,
+   16,
+   21
+  ],
+  "peak_heights": [
+   0.044,
+   0.138,
+   0.031
+  ],
+  "max_peak": 16,
+  "logit_lens_rank1_majority_layer": 23,
+  "logit_lens_class_acc50_layer": 19,
+  "secs": 7
+ },
+ "letter": {
+  "task": "letter",
+  "n_prompts": 468,
+  "n_classes": 26,
+  "final_layer_class_acc": 0.515,
+  "top3_peaks": [
+   16,
+   18,
+   21
+  ],
+  "peak_heights": [
+   0.049,
+   0.122,
+   0.066
+  ],
+  "max_peak": 18,
+  "logit_lens_rank1_majority_layer": 30,
+  "logit_lens_class_acc50_layer": 30,
+  "secs": 10
+ },
+ "color": {
+  "task": "color",
+  "n_prompts": 144,
+  "n_classes": 8,
+  "final_layer_class_acc": 1.0,
+  "top3_peaks": [
+   3,
+   14,
+   22
+  ],
+  "peak_heights": [
+   0.054,
+   0.044,
+   0.028
+  ],
+  "max_peak": 3,
+  "logit_lens_rank1_majority_layer": 21,
+  "logit_lens_class_acc50_layer": 17,
+  "secs": 3
+ },
+ "emotion": {
+  "task": "emotion",
+  "n_prompts": 144,
+  "n_classes": 8,
+  "final_layer_class_acc": 0.972,
+  "top3_peaks": [
+   2,
+   4,
+   13
+  ],
+  "peak_heights": [
+   0.04,
+   0.039,
+   0.027
+  ],
+  "max_peak": 2,
+  "logit_lens_rank1_majority_layer": 31,
+  "logit_lens_class_acc50_layer": 17,
+  "secs": 4
+ },
+ "ctxcolor": {
+  "task": "ctxcolor",
+  "n_prompts": 192,
+  "n_classes": 8,
+  "final_layer_class_acc": 1.0,
+  "top3_peaks": [
+   5,
+   12,
+   16
+  ],
+  "peak_heights": [
+   0.071,
+   0.074,
+   0.039
+  ],
+  "max_peak": 12,
+  "logit_lens_rank1_majority_layer": 21,
+  "logit_lens_class_acc50_layer": 16,
+  "secs": 6
+ }
+}

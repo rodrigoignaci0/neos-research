@@ -1,0 +1,25 @@
+# Secrets and credentials — never commit
+.env
+.env.*
+!.env.example
+*token*
+*secret*
+setup_vastai.sh
+
+# Model weights and large artifacts
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.gguf
+*.npz
+.hf_home/
+hf_cache/
+
+# Python / OS
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store

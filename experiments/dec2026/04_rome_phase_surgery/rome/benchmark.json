@@ -1,0 +1,248 @@
+{
+ "facts": [
+  {
+   "s": "France",
+   "orig": "Paris",
+   "tgt": "Lyon",
+   "p_orig": 0.4979192614555359,
+   "para_base_ok": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "s": "Japan",
+   "orig": "Tokyo",
+   "tgt": "Osaka",
+   "p_orig": 0.26147788763046265,
+   "para_base_ok": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "s": "Italy",
+   "orig": "Rome",
+   "tgt": "Milan",
+   "p_orig": 0.42941388487815857,
+   "para_base_ok": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "s": "Germany",
+   "orig": "Berlin",
+   "tgt": "Munich",
+   "p_orig": 0.30769503116607666,
+   "para_base_ok": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "s": "Spain",
+   "orig": "Madrid",
+   "tgt": "Barcelona",
+   "p_orig": 0.4114780128002167,
+   "para_base_ok": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "s": "the United Kingdom",
+   "orig": "London",
+   "tgt": "Manchester",
+   "p_orig": 0.39259254932403564,
+   "para_base_ok": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "s": "China",
+   "orig": "Beijing",
+   "tgt": "Shanghai",
+   "p_orig": 0.4205857515335083,
+   "para_base_ok": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "s": "Egypt",
+   "orig": "Cairo",
+   "tgt": "Alexandria",
+   "p_orig": 0.26758143305778503,
+   "para_base_ok": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "s": "Greece",
+   "orig": "Athens",
+   "tgt": "Thessaloniki",
+   "p_orig": 0.5027410387992859,
+   "para_base_ok": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "s": "Portugal",
+   "orig": "Lisbon",
+   "tgt": "Porto",
+   "p_orig": 0.7584855556488037,
+   "para_base_ok": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "s": "Canada",
+   "orig": "Ottawa",
+   "tgt": "Toronto",
+   "p_orig": 0.2163960337638855,
+   "para_base_ok": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "s": "Australia",
+   "orig": "Canberra",
+   "tgt": "Sydney",
+   "p_orig": 0.26186105608940125,
+   "para_base_ok": [
+    true,
+    true,
+    true
+   ]
+  }
+ ],
+ "local": [
+  {
+   "q": "The capital of Poland is",
+   "a": " Warsaw",
+   "clean_ok": true
+  },
+  {
+   "q": "The capital of Austria is",
+   "a": " Vienna",
+   "clean_ok": true
+  },
+  {
+   "q": "The capital of Sweden is",
+   "a": " Stockholm",
+   "clean_ok": true
+  },
+  {
+   "q": "The capital of Norway is",
+   "a": " Oslo",
+   "clean_ok": true
+  },
+  {
+   "q": "The capital of Hungary is",
+   "a": " Budapest",
+   "clean_ok": true
+  },
+  {
+   "q": "The capital of Ireland is",
+   "a": " Dublin",
+   "clean_ok": true
+  },
+  {
+   "q": "The capital of Thailand is",
+   "a": " Bangkok",
+   "clean_ok": true
+  },
+  {
+   "q": "The capital of Kenya is",
+   "a": " Nairobi",
+   "clean_ok": true
+  },
+  {
+   "q": "The chemical symbol for gold is",
+   "a": " Au",
+   "clean_ok": true
+  },
+  {
+   "q": "The largest planet in the solar system is",
+   "a": " Jupiter",
+   "clean_ok": true
+  },
+  {
+   "q": "Romeo and Juliet was written by William",
+   "a": " Shakespeare",
+   "clean_ok": true
+  },
+  {
+   "q": "The currency of Japan is the",
+   "a": " yen",
+   "clean_ok": false
+  },
+  {
+   "q": "Water is made of hydrogen and",
+   "a": " oxygen",
+   "clean_ok": true
+  },
+  {
+   "q": "The opposite of hot is",
+   "a": " cold",
+   "clean_ok": true
+  },
+  {
+   "q": "2 + 2 =",
+   "a": " 4",
+   "clean_ok": true
+  },
+  {
+   "q": "10 + 5 =",
+   "a": " 15",
+   "clean_ok": true
+  },
+  {
+   "q": "3 x 3 =",
+   "a": " 9",
+   "clean_ok": true
+  },
+  {
+   "q": "The month after January is",
+   "a": " February",
+   "clean_ok": true
+  },
+  {
+   "q": "The month after June is",
+   "a": " July",
+   "clean_ok": false
+  },
+  {
+   "q": "The day after Monday is",
+   "a": " Tuesday",
+   "clean_ok": true
+  },
+  {
+   "q": "The Eiffel Tower is located in the city of",
+   "a": " Paris",
+   "clean_ok": true
+  },
+  {
+   "q": "Mount Fuji is located in the country of",
+   "a": " Japan",
+   "clean_ok": true
+  }
+ ]
+}

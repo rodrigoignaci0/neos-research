@@ -1,0 +1,178 @@
+{
+ "exp1_exact": [
+  {
+   "layer": 0,
+   "rank_Paris": 99825,
+   "p_Paris": 2.9019346925451828e-08,
+   "top1": "焘"
+  },
+  {
+   "layer": 1,
+   "rank_Paris": 26354,
+   "p_Paris": 1.4225355471353396e-06,
+   "top1": "从根本"
+  },
+  {
+   "layer": 2,
+   "rank_Paris": 29015,
+   "p_Paris": 1.1363736120983958e-06,
+   "top1": "从根本"
+  },
+  {
+   "layer": 3,
+   "rank_Paris": 22235,
+   "p_Paris": 3.3321302908007056e-06,
+   "top1": "从根本"
+  },
+  {
+   "layer": 4,
+   "rank_Paris": 51796,
+   "p_Paris": 1.8477439311936905e-07,
+   "top1": "从根本"
+  },
+  {
+   "layer": 5,
+   "rank_Paris": 53397,
+   "p_Paris": 2.0782422893717012e-08,
+   "top1": "从根本"
+  },
+  {
+   "layer": 6,
+   "rank_Paris": 20109,
+   "p_Paris": 4.6947621967774467e-07,
+   "top1": "从根本"
+  },
+  {
+   "layer": 7,
+   "rank_Paris": 20048,
+   "p_Paris": 6.038836772859213e-07,
+   "top1": "一致好评"
+  },
+  {
+   "layer": 8,
+   "rank_Paris": 16572,
+   "p_Paris": 4.918419449495559e-07,
+   "top1": " 生命周期"
+  },
+  {
+   "layer": 9,
+   "rank_Paris": 5373,
+   "p_Paris": 9.512069141237589e-07,
+   "top1": " 生命周期"
+  },
+  {
+   "layer": 10,
+   "rank_Paris": 1498,
+   "p_Paris": 7.38408789402456e-06,
+   "top1": "一致好评"
+  },
+  {
+   "layer": 11,
+   "rank_Paris": 1677,
+   "p_Paris": 1.188596070278436e-05,
+   "top1": "一致好评"
+  },
+  {
+   "layer": 12,
+   "rank_Paris": 7401,
+   "p_Paris": 1.9905639874195913e-06,
+   "top1": " 生命周期"
+  },
+  {
+   "layer": 13,
+   "rank_Paris": 2928,
+   "p_Paris": 5.354137101676315e-06,
+   "top1": " 自动生成"
+  },
+  {
+   "layer": 14,
+   "rank_Paris": 4467,
+   "p_Paris": 6.803206247241178e-07,
+   "top1": "℠"
+  },
+  {
+   "layer": 15,
+   "rank_Paris": 9783,
+   "p_Paris": 1.4459664043897646e-07,
+   "top1": " strugg"
+  },
+  {
+   "layer": 16,
+   "rank_Paris": 10723,
+   "p_Paris": 2.0935367217589373e-07,
+   "top1": " strugg"
+  },
+  {
+   "layer": 17,
+   "rank_Paris": 9760,
+   "p_Paris": 8.408543976656802e-07,
+   "top1": " strugg"
+  },
+  {
+   "layer": 18,
+   "rank_Paris": 7189,
+   "p_Paris": 3.3326958259749517e-07,
+   "top1": " strugg"
+  },
+  {
+   "layer": 19,
+   "rank_Paris": 14859,
+   "p_Paris": 4.0452005123370327e-07,
+   "top1": " strugg"
+  },
+  {
+   "layer": 20,
+   "rank_Paris": 4630,
+   "p_Paris": 8.020176210266072e-06,
+   "top1": " strugg"
+  },
+  {
+   "layer": 21,
+   "rank_Paris": 6696,
+   "p_Paris": 6.500158633571118e-06,
+   "top1": " strugg"
+  },
+  {
+   "layer": 22,
+   "rank_Paris": 1698,
+   "p_Paris": 9.546673027216457e-06,
+   "top1": "____"
+  },
+  {
+   "layer": 23,
+   "rank_Paris": 55,
+   "p_Paris": 0.0012430872302502394,
+   "top1": "____"
+  },
+  {
+   "layer": 24,
+   "rank_Paris": 1,
+   "p_Paris": 0.36117005348205566,
+   "top1": " Paris"
+  },
+  {
+   "layer": 25,
+   "rank_Paris": 1,
+   "p_Paris": 0.8634288907051086,
+   "top1": " Paris"
+  },
+  {
+   "layer": 26,
+   "rank_Paris": 1,
+   "p_Paris": 0.9853057265281677,
+   "top1": " Paris"
+  },
+  {
+   "layer": 27,
+   "rank_Paris": 1,
+   "p_Paris": 0.9693664908409119,
+   "top1": " Paris"
+  },
+  {
+   "layer": 28,
+   "rank_Paris": 1,
+   "p_Paris": 0.4990316927433014,
+   "top1": " Paris"
+  }
+ ]
+}
